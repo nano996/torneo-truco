@@ -244,8 +244,7 @@ export default function App() {
     <div className="app">
       <header className="header">
         <div className="brand">
-          <img src="/escudo-real-merengual.png" alt="Escudo Real Merengual" />
-          <h1>Torneo de Truco</h1>
+          <h1>Truco Argento</h1>
         </div>
         <div className="header-actions">
           <div className="tabs" role="tablist">
